@@ -1,0 +1,155 @@
+
+@media (max-width: 992px) {
+
+    
+    .navbar {
+        width: 95%;
+        flex-direction: column;
+        gap: 15px;
+        top: 10px;
+        padding: 15px;
+        border-radius: 8px;
+    }
+
+    .nav-links {
+        gap: 15px;
+       
+        justify-content: center;
+    }
+
+    .nav-links li a {
+        font-size: 12px;
+    }
+
+    
+    .hero {
+        padding-top: 180px; 
+        text-align: center;
+    }
+
+    .hero-container {
+        flex-direction: column;
+        width: 90%;
+        margin-top: 20px;
+    }
+
+    .hero-titles {
+        width: 100%;
+    }
+
+    .hero-title {
+        font-size: 45px;
+    }
+
+    .trending-badge {
+        left: 0;
+        transform: translateX(-50%) translateY(0) rotate(-2deg);
+        margin-bottom: 30px;
+    }
+
+    .hero-btns {
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .hero-btns button {
+        width: 100%; 
+    }
+
+    .hero-image-container {
+        margin: 40px auto;
+        transform: rotate(0deg); 
+        box-shadow: 10px 10px 0px black;
+    }
+
+    .main-img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+    }
+
+
+    .main-layout {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .article-card {
+        flex-direction: column; 
+        height: auto;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .article-image img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .new-tag {
+        left: 5%;
+        top: 5%;
+    }
+
+    .sidebar {
+        position: static;
+        width: 100%;
+    }
+
+    
+    .authors-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .author-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .join-section {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .join-content {
+        width: 100%;
+        margin-bottom: 40px;
+    }
+
+    .testimonials-sidebar {
+        width: 100%;
+        box-shadow: 10px 10px 0px #000;
+    }
+
+    
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .logo-box {
+        margin: 0 auto 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .legal-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .legal-links a {
+        margin: 0;
+    }
+}
