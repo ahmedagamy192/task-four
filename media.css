@@ -152,4 +152,9 @@
     .legal-links a {
         margin: 0;
     }
+
+    .authors-section::before,.authors-section::after,.hero::before, .hero::after{
+        z-index: -1;
+    }
+   
 }
